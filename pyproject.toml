@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evolverank"
+version = "0.1.0"
+description = "Pairwise learning-to-rank of protein variants from protein language model embeddings"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "scipy",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+evolverank = "evolverank.cli:main"
+evolverank-simulate = "evolverank.simulate_cli:main"
+
+[tool.setuptools]
+packages = ["evolverank"]
